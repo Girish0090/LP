@@ -3,13 +3,13 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "dev:ssr": "ng run laxmi_Prabhu:serve-ssr",
+    "dev:ssr": "node init && ng run laxmi_Prabhu:serve-ssr",
     "serve:ssr": "node dist/laxmi_Prabhu/server/main.js",
-    "build:ssr": "ng build && ng run laxmi_Prabhu:server",
+    "build:ssr": "node init && ng build && ng run laxmi_Prabhu:server",
     "prerender": "ng run laxmi_Prabhu:prerender"
   },
   "private": true,
